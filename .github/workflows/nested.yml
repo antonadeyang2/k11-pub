@@ -1,0 +1,12 @@
+name: nested
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/nested.yml']
+permissions:
+  contents: read
+jobs:
+  nested_missing:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: antonadetest/g2-src/nested@side
