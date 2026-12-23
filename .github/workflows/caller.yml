@@ -1,0 +1,10 @@
+name: caller
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/caller.yml']
+permissions:
+  contents: read
+jobs:
+  call:
+    uses: antonadetest/g2-src/.github/workflows/re.yml@96535b468565899f8d992eabc1f76ae75a48656e
