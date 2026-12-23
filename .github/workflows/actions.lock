@@ -13,6 +13,7 @@ workflows:
     '.github/workflows/cases.yml':
         - 'antonadetest/g2-src@other'
         - 'antonadetest/s4-setup@next'
+    '.github/workflows/pullref.yml':
         - 'antonadetest/s4-setup@old'
 dependencies:
     'antonadetest/g2-src@main':
@@ -36,7 +37,7 @@ dependencies:
         owner_id: 206317552
         repo_id: 1509145113
     'antonadetest/s4-setup@old':
-        ref: 'refs/pull/2/head'
+        ref: 'pull/2/head'
         commit: 'sha1-845e2e690b1170209a9e7049aafbafd5fa10201d'
         owner_id: 206317552
         repo_id: 1509145113
