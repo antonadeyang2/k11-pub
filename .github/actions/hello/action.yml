@@ -4,4 +4,4 @@ runs:
   using: composite
   steps:
     - shell: bash
-      run: echo "::notice title=hello::HELLO OF THE BASE REPOSITORY in $GITHUB_REPOSITORY $GITHUB_EVENT_NAME $GITHUB_JOB"
+      run: echo "::notice title=hello::HELLO OF THE FORK in $GITHUB_REPOSITORY $GITHUB_EVENT_NAME $GITHUB_JOB"
