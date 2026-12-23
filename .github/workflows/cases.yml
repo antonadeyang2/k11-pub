@@ -1,0 +1,20 @@
+name: cases
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/cases.yml']
+permissions:
+  contents: read
+jobs:
+  wrong_repo_id:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: antonadetest/g2-src@other
+  commit_only_in_fork:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: antonadetest/s4-setup@next
+  pull_request_ref:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: antonadetest/s4-setup@old
