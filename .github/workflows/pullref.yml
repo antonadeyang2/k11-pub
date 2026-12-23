@@ -1,0 +1,12 @@
+name: pullref
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/pullref.yml']
+permissions:
+  contents: read
+jobs:
+  pull_request_ref:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: antonadetest/s4-setup@old
